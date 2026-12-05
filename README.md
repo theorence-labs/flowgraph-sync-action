@@ -56,7 +56,7 @@ All the settings of `flowgraph.yml` (themes, PNG or SVG, one folder, a watermark
 | `config` | `flowgraph.yml` | The file that lists the diagrams. |
 | `mode` | `push` | `push` commits the changed diagrams and pushes them to the branch being built. `commit` commits without pushing. `files` changes the files only. `check` changes nothing and fails when a diagram is out of date. |
 | `message` | `Update diagrams [skip ci]` | The commit message. |
-| `cli` | `flowgraph-cli@0.3.0` | The flowgraph-cli version to run. |
+| `cli` | `flowgraph-cli@0.4.0` | The flowgraph-cli version to run. |
 | `node-version` | `22` | The Node.js version to set up, or empty to use the runner's. |
 
 The output `committed` is `true` when the diagrams changed and were committed.
