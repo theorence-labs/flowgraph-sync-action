@@ -25,7 +25,7 @@ inputs:
   cli:
     description: The flowgraph-cli package to run, as npx takes it.
     required: false
-    default: flowgraph-cli@0.4.0
+    default: flowgraph-cli@0.4.1
   node-version:
     description: The Node.js version to set up (20 or later), or empty to use the runner's own.
     required: false
