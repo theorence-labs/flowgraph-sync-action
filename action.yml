@@ -1,5 +1,5 @@
 name: Flowgraph diagram sync
-description: Redraw the architecture diagrams in your README from your code and configuration on every push, and commit them or open a pull request.
+description: Redraw the architecture diagrams in your README from your code on every push, and commit them or open a pull request.
 author: Theorence Labs
 branding:
   icon: git-branch
